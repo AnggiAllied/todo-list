@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List - Anggi</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1>Todo List</h1>
+        </header>
+
+        <form>
+            <input type="text" id="task-input" placeholder="Add a todo...">
+            <input type="date" id="due-date-input" placeholder="dd/mm/yyyy">
+            <button type="button" onclick="validateForm();" class="add-button">+</button>
+        </form>
+
+        <section class="action-buttons">
+            <button onclick="filterTasks();" class="filter-button">FILTER</button>
+            <button onclick="deleteAll();" class="delete-all-button">DELETE ALL</button>
+        </section>
+
+        <div class="task-list-header">
+            <span class="header-task">TASK</span>
+            <span class="header-due-date">DUE DATE</span>
+            <span class="header-status">STATUS</span>
+            <span class="header-actions">ACTIONS</span>
+        </div>
+
+        <div class="task-list-container">
+            <ul id="task-list">
+                </ul>
+            <p id="no-task-found">No task found</p>
+        </div>
+    </main>
+
+    <footer>
+        <span>&copy; 2023 AnggiAllied, All rights reserved.</span>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
